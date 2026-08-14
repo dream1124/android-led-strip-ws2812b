@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 零权限：抽象命名空间的 unix socket 不受任何 Android 权限管辖，
+     App 也不碰文件 / 网络 / 硬件。见 ../Implementation plan/05 §4.7 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="LED Demo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LedDemo">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

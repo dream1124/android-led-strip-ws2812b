@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 用系统主题打底，这样不必引入 Views 版 Material Components 库 -->
+<resources>
+    <style name="Theme.LedDemo" parent="android:Theme.Material.NoActionBar" />
+</resources>

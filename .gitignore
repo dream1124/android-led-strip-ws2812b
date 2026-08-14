@@ -1,0 +1,51 @@
+# ==========================================================
+# 归档提交用 .gitignore
+# 原则：只保留源码与文档；排除签名密钥、构建产物、第三方二进制
+# ==========================================================
+
+# ---------- 签名密钥与本地凭证（绝不提交）----------
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.pk8
+*.key
+*.idsig
+local.properties
+.claude/settings.local.json
+
+# ---------- 构建产物 ----------
+build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+out/
+bin/
+obj/
+gen/
+captures/
+*.o
+*.a
+*.so
+*.class
+*.dex
+*.apk
+*.aab
+*.aar
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- IDE / 操作系统 ----------
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.swp
